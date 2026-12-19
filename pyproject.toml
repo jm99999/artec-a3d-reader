@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "artec-a3d-reader"
+version = "0.1.0"
+description = "Read Artec Studio project files (.a3d + data/) from an Artec Leo without Artec Studio: scans, frame meshes, poses, photos"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "GPL-3.0-or-later" }
+keywords = ["artec", "artec-leo", "artec-studio", "a3d", "3d-scanning", "file-format", "reverse-engineering", "point-cloud", "mesh"]
+dependencies = ["rocksdict>=0.3", "zstandard>=0.22", "numpy>=1.24"]
+
+[project.optional-dependencies]
+mesh = ["open3d>=0.18", "scipy", "matplotlib"]
+test = ["pytest"]
+
+[project.scripts]
+a3d = "a3d.cli:main"
+
+[tool.setuptools]
+packages = ["a3d"]

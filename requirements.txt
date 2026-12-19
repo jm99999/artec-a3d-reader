@@ -1,0 +1,7 @@
+rocksdict>=0.3
+zstandard>=0.22
+numpy>=1.24
+# optional, for examples/register_scans.py and examples/mesh_sessions.py
+# open3d>=0.18
+# scipy
+# matplotlib
